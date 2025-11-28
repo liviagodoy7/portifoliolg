@@ -12,7 +12,7 @@ export default function Contato() {
         </div>
         <div className="contato-item">
           <h3>LinkedIn</h3>
-          <a href="https://github.com/liviagodoy7">Meu perfil profissional</a>
+          <a href="https://www.linkedin.com/in/livia-godoy-9219a9377/">Meu perfil profissional</a>
           
         </div>
         <div className="contato-item">
@@ -22,4 +22,5 @@ export default function Contato() {
       </div>
     </section>
   );
+
 }
